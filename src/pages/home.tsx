@@ -87,7 +87,6 @@ const Home = () => {
                             }
                         }
                         ]}
-                        
                         >
                             <Input/>
                         </Form.Item>
